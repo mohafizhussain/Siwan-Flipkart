@@ -157,7 +157,7 @@ const products_detail = [
         brand: "Levis",
         name: "Tshirt",
         discount_price: 389,
-        original_price: 649,
+        original_price:649,
         discount: "40% off",
         category: "Clothing"
     }
@@ -221,16 +221,30 @@ function gettingDataOfAddtoCart(addtocartDetail) {
 
     localStorage.setItem("addtocartProduct", saveallDataSend);
 }
+    function creatingelement(arr) {
 
-function creatingelement(arr) {
-
+        // Main product box
     const appendingDiv = document.createElement("div");
+    appendingDiv.className = "product-card";
+
+    // Box structure styling
+    appendingDiv.style.border = "1px solid #fb3a3a";
+    appendingDiv.style.borderRadius = "10px";
+    appendingDiv.style.padding = "15px";
+    appendingDiv.style.width = "290px 30px";
+    appendingDiv.style.boxShadow = "0px 4px 10px rgba(0,0,0,0.2)";
+    appendingDiv.style.textAlign = "center";
+    appendingDiv.style.boxSizing = "border-box";
+    appendingDiv.style.backgroundColor = "white";
+    appendingDiv.style.transition = "0.3s";
     appendingDiv.className = "product-card";
 
     const imageAppendElement = document.createElement("img");
     imageAppendElement.src = arr.image;
 
     // styling image
+    imageAppendElement.style.transform = "translateY(-10Y)";
+    imageAppendElement.style.filter = "drop-shadow(0px 8px 10px rgba(0,0,0,0,3))"
     imageAppendElement.style.borderRadius = "50px";
 
     const DataOfProductDiv = document.createElement("div");
@@ -240,7 +254,7 @@ function creatingelement(arr) {
     brandAppendElement.textContent = arr.brand;
 
     // brand styling
-    brandAppendElement.style.color = "red";
+    brandAppendElement.style.color = "orange";
     brandAppendElement.style.fontWeight = "bold";
 
     const nameAppendElement = document.createElement("p");
@@ -317,7 +331,8 @@ function creatingelement(arr) {
     shareButton.className = "share-button";
 
     // Add to Cart Button Styling
-    buttonAppendElement.style.backgroundColor = "orange";
+    buttonAppendElement.style.display = "block";
+    buttonAppendElement.style.backgroundColor = "white";
     buttonAppendElement.style.color = "black";
     buttonAppendElement.style.padding = "10px 20px";
     buttonAppendElement.style.border = "1px solid blue";
@@ -325,6 +340,44 @@ function creatingelement(arr) {
     buttonAppendElement.style.cursor = "pointer";
     buttonAppendElement.style.fontSize = "16px";
     buttonAppendElement.style.fontWeight = "bold";
+    buttonAppendElement.style.width = "230px";
+    buttonAppendElement.style.margin = "5px auto"
+
+     // buy now button styling
+     buttonBuyAppendElement.style.display = "block";
+    buttonBuyAppendElement.style.backgroundColor = "orange";
+    buttonBuyAppendElement.style.color = "black";
+    buttonBuyAppendElement.style.padding = "10px 20px";
+    buttonBuyAppendElement.style.border = "1px solid blue";
+    buttonBuyAppendElement.style.borderRadius = "5px";
+    buttonBuyAppendElement.style.cursor = "pointer";
+    buttonBuyAppendElement.style.fontSize = "16px";
+    buttonBuyAppendElement.style.fontWeight = "bold";
+    buttonBuyAppendElement.style.width = "230px";
+     buttonBuyAppendElement.style.margin = "5px auto";
+
+    //item in cart hover
+    buttonAppendElement.onmouseover = function(){
+        this.style.backgroundColor = "#c2eac4";
+        this.style.Color = "white";
+        this.style.transition= "0.3s";
+    }
+    buttonAppendElement.onmouseout = function (){
+
+        this.style.backgroundColor = "white";
+        this.style.color ="black";
+    }
+     //buy now hover
+      buttonBuyAppendElement.onmouseover = function(){
+        this.style.backgroundColor = "#6f6b71";
+        this.style.Color = "white";
+        this.style.transition= "0.3s";
+    }
+    buttonBuyAppendElement.onmouseout = function (){
+
+        this.style.backgroundColor = "orange";
+        this.style.color ="black";
+    }
 
     // Appending elements
     appendingDiv.appendChild(imageAppendElement);
