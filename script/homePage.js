@@ -240,7 +240,7 @@ function creatingelement(arr) {
     brandAppendElement.textContent = arr.brand;
 
     // brand styling
-    brandAppendElement.style.color = "red";
+    brandAppendElement.style.color = "orange";
     brandAppendElement.style.fontWeight = "bold";
 
     const nameAppendElement = document.createElement("p");
@@ -341,6 +341,30 @@ function creatingelement(arr) {
     buttonBuyAppendElement.style.fontWeight = "bold";
     buttonBuyAppendElement.style.width = "230px";
      buttonBuyAppendElement.style.margin = "5px auto";
+
+    //item in cart hover
+    buttonAppendElement.onmouseover = function(){
+        this.style.backgroundColor = "#c2eac4";
+        this.style.Color = "white";
+        this.style.transition= "0.3s";
+    }
+    buttonAppendElement.onmouseout = function (){
+
+        this.style.backgroundColor = "white";
+        this.style.color ="black";
+    }
+     //buy now hover
+      buttonBuyAppendElement.onmouseover = function(){
+        this.style.backgroundColor = "#6f6b71";
+        this.style.Color = "white";
+        this.style.transition= "0.3s";
+    }
+    buttonBuyAppendElement.onmouseout = function (){
+
+        this.style.backgroundColor = "orange";
+        this.style.color ="black";
+    }
+
     // Appending elements
     appendingDiv.appendChild(imageAppendElement);
 
