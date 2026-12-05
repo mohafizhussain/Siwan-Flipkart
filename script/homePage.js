@@ -157,7 +157,7 @@ const products_detail = [
         brand: "Levis",
         name: "Tshirt",
         discount_price: 389,
-        original_price: 649,
+        original_price:649,
         discount: "40% off",
         category: "Clothing"
     }
@@ -221,16 +221,30 @@ function gettingDataOfAddtoCart(addtocartDetail) {
 
     localStorage.setItem("addtocartProduct", saveallDataSend);
 }
+    function creatingelement(arr) {
 
-function creatingelement(arr) {
-
+        // Main product box
     const appendingDiv = document.createElement("div");
+    appendingDiv.className = "product-card";
+
+    // Box structure styling
+    appendingDiv.style.border = "1px solid #fb3a3a";
+    appendingDiv.style.borderRadius = "10px";
+    appendingDiv.style.padding = "15px";
+    appendingDiv.style.width = "290px 30px";
+    appendingDiv.style.boxShadow = "0px 4px 10px rgba(0,0,0,0.2)";
+    appendingDiv.style.textAlign = "center";
+    appendingDiv.style.boxSizing = "border-box";
+    appendingDiv.style.backgroundColor = "white";
+    appendingDiv.style.transition = "0.3s";
     appendingDiv.className = "product-card";
 
     const imageAppendElement = document.createElement("img");
     imageAppendElement.src = arr.image;
 
     // styling image
+    imageAppendElement.style.transform = "translateY(-10Y)";
+    imageAppendElement.style.filter = "drop-shadow(0px 8px 10px rgba(0,0,0,0,3))"
     imageAppendElement.style.borderRadius = "50px";
 
     const DataOfProductDiv = document.createElement("div");
