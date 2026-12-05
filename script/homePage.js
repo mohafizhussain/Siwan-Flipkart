@@ -317,7 +317,8 @@ function creatingelement(arr) {
     shareButton.className = "share-button";
 
     // Add to Cart Button Styling
-    buttonAppendElement.style.backgroundColor = "orange";
+    buttonAppendElement.style.display = "block";
+    buttonAppendElement.style.backgroundColor = "white";
     buttonAppendElement.style.color = "black";
     buttonAppendElement.style.padding = "10px 20px";
     buttonAppendElement.style.border = "1px solid blue";
@@ -325,7 +326,21 @@ function creatingelement(arr) {
     buttonAppendElement.style.cursor = "pointer";
     buttonAppendElement.style.fontSize = "16px";
     buttonAppendElement.style.fontWeight = "bold";
+    buttonAppendElement.style.width = "230px";
+    buttonAppendElement.style.margin = "5px auto"
 
+     // buy now button styling
+     buttonBuyAppendElement.style.display = "block";
+    buttonBuyAppendElement.style.backgroundColor = "orange";
+    buttonBuyAppendElement.style.color = "black";
+    buttonBuyAppendElement.style.padding = "10px 20px";
+    buttonBuyAppendElement.style.border = "1px solid blue";
+    buttonBuyAppendElement.style.borderRadius = "5px";
+    buttonBuyAppendElement.style.cursor = "pointer";
+    buttonBuyAppendElement.style.fontSize = "16px";
+    buttonBuyAppendElement.style.fontWeight = "bold";
+    buttonBuyAppendElement.style.width = "230px";
+     buttonBuyAppendElement.style.margin = "5px auto";
     // Appending elements
     appendingDiv.appendChild(imageAppendElement);
 
