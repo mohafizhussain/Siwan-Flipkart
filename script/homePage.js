@@ -265,11 +265,13 @@ function gettingDataOfAddtoCart(addtocartDetail) {
     nameAppendElement.style.fontWeight = "bold";
 
     const discount_priceAppendElement = document.createElement("p");
-    discount_priceAppendElement.textContent = arr.discount_price;
+    discount_priceAppendElement.textContent = "₹"+ arr.discount_price;
 
     const Original_priceElement = document.createElement("p");
-    Original_priceElement.textContent = arr.original_price;
-
+    Original_priceElement.textContent ="₹"+ arr.original_price;
+      //orignal price styling
+      Original_priceElement.style.textDecoration = "line-through";
+      Original_priceElement.style.color = "grey";
     const discountAppendElement = document.createElement("p");
     discountAppendElement.textContent = arr.discount;
     // discount styling
