@@ -272,7 +272,13 @@ function gettingDataOfAddtoCart(addtocartDetail) {
 
     const discountAppendElement = document.createElement("p");
     discountAppendElement.textContent = arr.discount;
-
+    // discount styling
+     discountAppendElement.style.width = "80px";
+     discountAppendElement.style.margin = "3px auto";
+     discountAppendElement.style.color = "balck";
+     discountAppendElement.style.backgroundColor = "#9bdea9";
+     discountAppendElement.style.borderRadius = "15px";
+     discountAppendElement.style.color = "#1c5328";
     // Add to Cart Button
     const buttonAppendElement = document.createElement("button");
 
